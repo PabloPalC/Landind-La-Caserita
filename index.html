@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>La Caserita | Comidas para llevar en Cartagena</title>
+    <meta name="description" content="La Caserita - Comidas para llevar con raciones generosas y precios magníficos en Cartagena, Murcia. Calidad, sabor y rapidez garantizados.">
+    <meta name="keywords" content="comidas para llevar Cartagena, comida rápida Cartagena, menú económico, paella, croquetas, comida casera">
+    <link rel="canonical" href="https://lacaserita.com/">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav data-aos="fade-down">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Nuestras comidas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content" data-aos="zoom-in">
+            <img src="media/img/logo.png" alt="La Caserita" class="hero-logo">
+            <p class="hero-tagline">Comidas para llevar de toda la vida</p>
+        </div>
+    </header>
+
+    <section class="train-best" aria-label="Sobre La Caserita">
+        <div class="train-best-content" data-aos="fade-right">
+            <h2>Raciones Generosas Siempre</h2>
+            <p class="train-text">En La Caserita te ofrecemos comida hecha con cuidado y calidad, con raciones que satisfacen de verdad. Cada plato es preparado con ingredientes seleccionados para que disfrutes del verdadero sabor casero a un precio que siempre te sorprenderá.</p>
+        </div>
+        <div class="train-best-image" data-aos="fade-left">
+            <img src="media/img/comida%20seccion%201.jpg" alt="Comida casera de La Caserita">
+        </div>
+    </section>
+    <div class="train-best-cta" data-aos="fade-up">
+        <a href="https://wa.me/34644856447" class="btn-cta" target="_blank">HACER PEDIDO</a>
+    </div>
+
+    <section class="menu-mensual" data-aos="fade-up">
+        <h2>Menú Mensual</h2>
+        <div class="menu-gallery">
+            <div class="menu-item" data-aos="zoom-in">
+                <img src="media/img/menu abril.jpg" alt="Menú de Abril" class="menu-img" onclick="abrirLightbox('media/img/menu abril.jpg', 'Menú de Abril')">
+                <p>Abril</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="cerrarLightbox()">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <main>
+        <section id="menu" class="disciplines">
+            <h2 data-aos="fade-up">NUESTRAS COMIDAS</h2>
+            <div class="grid-disciplines">
+                <div class="flip-card" data-aos="flip-left">
+                    <div class="flip-card-inner">
+                        <div class="flip-front" style="background-image: url('media/img/foto%20tarjeta%201.jpg');"></div>
+                        <div class="flip-back">
+                            <i class="fas fa-utensils discipline-icon" aria-hidden="true"></i>
+                            <h4>Platos Caseros</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="flip-card-inner">
+                        <div class="flip-front" style="background-image: url('media/img/foto%20tarjeta%202.jpg');"></div>
+                        <div class="flip-back">
+                            <i class="fas fa-cheese discipline-icon" aria-hidden="true"></i>
+                            <h4>Comida del Día</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="flip-card-inner">
+                        <div class="flip-front" style="background-image: url('media/img/foto%20tarjeta%203.jpg');"></div>
+                        <div class="flip-back">
+                            <i class="fas fa-apple-alt discipline-icon" aria-hidden="true"></i>
+                            <h4>Opciones Variadas</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <div class="footer-container">
+            <div class="footer-col" data-aos="fade-up">
+                <h3>CONTACTO</h3>
+                <p><i class="fas fa-map-marker-alt"></i> C/ Jiménez de la Espada, 21</p>
+                <p><i class="fas fa-phone"></i> 📲 623 00 57 57</p>
+                <br>
+                <p><i class="fas fa-motorcycle"></i> Envío a domicilio</p>
+                <p><i class="fas fa-phone"></i> ☎️ 644 85 64 47</p>
+                <a href="https://wa.me/34644856447" class="btn-cta" target="_blank">PEDIR POR WHATSAPP</a>
+            </div>
+
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h3>HORARIO</h3>
+                <div class="schedule-grid">
+                    <div class="schedule-row"><span class="day">Lun - Vie</span> <span class="hours">10:00–21:00</span></div>
+                    <div class="schedule-row"><span class="day">Sábado</span> <span class="hours">10:00–21:00</span></div>
+                    <div class="schedule-row"><span class="day">Domingo</span> <span class="hours closed">Cerrado</span></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ 
+            duration: 1000, 
+            once: true,
+            offset: 100 
+        });
+
+        // Lightbox Functions
+        function abrirLightbox(src, title) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightboxImg');
+            const caption = document.getElementById('lightboxCaption');
+            
+            img.src = src;
+            caption.textContent = title;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function cerrarLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Cerrar lightbox al hacer clic fuera de la imagen
+        document.getElementById('lightbox').addEventListener('click', function(event) {
+            if (event.target === this) {
+                cerrarLightbox();
+            }
+        });
+
+        // Cerrar lightbox con tecla Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                cerrarLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
